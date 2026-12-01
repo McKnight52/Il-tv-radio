@@ -292,3 +292,5 @@ https://1062onair.runi.ac.il/idc123.mp3
 https://online.star33radio.com:1115/stream
 #EXTINF:-1 radio="true" group-title="Israel Radio | Other" tvg-id="radio-bbb4b5d5-257d-446d-887b-0f09551cc962",Душа Кавказа
 https://www.kavkazportal.com/live
+#EXTINF:-1 radio="true" group-title="Israel Radio | Music" tvg-id="radio-13d86ff8-058f-44e6-ba21-ccd065fb5dca" tvg-logo="https://www.jointil.com/broadcast/images/joint.radio350X350.png",#joint radio Blues Rock
+https://jointil.com/stream-blues
