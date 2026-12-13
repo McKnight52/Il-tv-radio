@@ -102,8 +102,6 @@ https://kanlivep2event-i.akamaihd.net/hls/live/749629/749629/playlist.m3u8
 https://kanlivep2event-i.akamaihd.net/hls/live/749628/749628/playlist.m3u8
 #EXTINF:-1 radio="true" group-title="Israel Radio | Main" tvg-id="radio-91935dcb-e4fb-49fc-81d9-8b8f8e2549d5" tvg-logo="http://cdn-profiles.tunein.com/s14201/images/logog.png",103FM
 https://cdn.cybercdn.live/103FM/Live/icecast.audio
-#EXTINF:-1 radio="true" group-title="Israel Radio | Main" tvg-id="radio-5357dc24-46cc-4671-9b55-26b811820c6c" tvg-logo="https://www.radio.net/images/broadcasts/39/23/20612/1/c300.png",Eco 99FM
-https://eco-live.mediacast.co.il/99fm_aac
 #EXTINF:-1 radio="true" group-title="Israel Radio | Main" tvg-id="radio-962f863e-0601-11e8-ae97-52543be04c81" tvg-logo="https://digital.100fm.co.il/logo192.png",Radios 100FM
 https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio
 #EXTINF:-1 radio="true" group-title="Israel Radio | Main" tvg-id="radio-82333dc7-7622-4cf1-a8d8-2068e0b79ec9" tvg-logo="http://102fm.co.il/favicon.ico",Radio Tel Aviv 102FM
