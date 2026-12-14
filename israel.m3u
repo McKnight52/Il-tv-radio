@@ -292,3 +292,5 @@ https://online.star33radio.com:1115/stream
 https://www.kavkazportal.com/live
 #EXTINF:-1 radio="true" group-title="Israel Radio | Music" tvg-id="radio-13d86ff8-058f-44e6-ba21-ccd065fb5dca" tvg-logo="https://www.jointil.com/broadcast/images/joint.radio350X350.png",#joint radio Blues Rock
 https://jointil.com/stream-blues
+#EXTINF:-1 radio="true" group-title="Israel Radio | Main" tvg-id="radio-5357dc24-46cc-4671-9b55-26b811820c6c" tvg-logo="https://www.radio.net/images/broadcasts/39/23/20612/1/c300.png",Eco 99FM
+https://eco-live.mediacast.co.il/99fm_aac
