@@ -3,12 +3,13 @@
     "failures": 0,
     "last_success": "2026-12-16",
     "last_check": "2026-12-16",
-    "result": "ok",
-    "observed_failures": 0,
+    "result": "media probe timeout",
+    "observed_failures": 1,
     "url": "https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8",
-    "uncertain": false,
+    "uncertain": true,
     "disposition": "active",
-    "attempts": []
+    "attempts": [],
+    "last_failed_day": "2026-12-16"
   },
   "ArutzHaYeladim.il@SD": {
     "failures": 0,
@@ -226,12 +227,13 @@
     "failures": 0,
     "last_success": "2026-12-16",
     "last_check": "2026-12-16",
-    "result": "ok",
-    "observed_failures": 0,
+    "result": "media probe timeout",
+    "observed_failures": 1,
     "url": "https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8",
-    "uncertain": false,
+    "uncertain": true,
     "disposition": "active",
-    "attempts": []
+    "attempts": [],
+    "last_failed_day": "2026-12-16"
   },
   "Kan11.il@SD": {
     "failures": 0,
@@ -786,37 +788,43 @@
     "attempts": []
   },
   "radio-0324180d-596a-4b6b-a486-67e606e23d36": {
-    "failures": 0,
+    "failures": 1,
     "last_success": "2026-12-16",
     "last_check": "2026-12-16",
-    "result": "ok",
-    "observed_failures": 0,
+    "result": "HTML instead of media",
+    "observed_failures": 1,
     "url": "https://jointil.com/stream-beat",
     "uncertain": false,
     "disposition": "active",
-    "attempts": []
+    "attempts": [],
+    "last_failed_day": "2026-12-16",
+    "last_counted_day": "2026-12-16"
   },
   "radio-13d86ff8-058f-44e6-ba21-ccd065fb5dca": {
-    "failures": 0,
+    "failures": 1,
     "last_success": "2026-12-16",
     "last_check": "2026-12-16",
-    "result": "ok",
-    "observed_failures": 0,
+    "result": "HTML instead of media",
+    "observed_failures": 1,
     "url": "https://jointil.com/stream-blues",
     "uncertain": false,
     "disposition": "active",
-    "attempts": []
+    "attempts": [],
+    "last_failed_day": "2026-12-16",
+    "last_counted_day": "2026-12-16"
   },
   "radio-06327e45-5b95-4164-b335-a1a5b8095a1b": {
-    "failures": 0,
+    "failures": 1,
     "last_success": "2026-12-16",
     "last_check": "2026-12-16",
-    "result": "ok",
-    "observed_failures": 0,
+    "result": "HTML instead of media",
+    "observed_failures": 1,
     "url": "https://jointil.com/stream-reggae",
     "uncertain": false,
     "disposition": "active",
-    "attempts": []
+    "attempts": [],
+    "last_failed_day": "2026-12-16",
+    "last_counted_day": "2026-12-16"
   },
   "radio-1a524655-ad7a-454b-ac8d-855188b740a3": {
     "failures": 0,
@@ -979,12 +987,20 @@
     "failures": 0,
     "last_success": "2026-12-16",
     "last_check": "2026-12-16",
-    "result": "ok",
-    "observed_failures": 0,
+    "result": "HTTP timeout",
+    "observed_failures": 1,
     "url": "https://radioangelika.com:8443/live",
-    "uncertain": false,
+    "uncertain": true,
     "disposition": "active",
-    "attempts": []
+    "attempts": [
+      {
+        "url": "https://radioangelika.com/[path withheld]",
+        "source": "Radio Browser UUID",
+        "skip": "source authorization needs review",
+        "result": "source authorization needs review"
+      }
+    ],
+    "last_failed_day": "2026-12-16"
   },
   "radio-03a782b9-13b8-462a-9da5-0a19a7f44a0f": {
     "failures": 0,
@@ -1592,17 +1608,15 @@
     "attempts": []
   },
   "radio-66ddc564-98ec-4901-a9e7-91fc2e64fcaa": {
-    "failures": 1,
-    "last_success": "2026-12-14",
+    "failures": 0,
+    "last_success": "2026-12-16",
     "last_check": "2026-12-16",
-    "result": "media probe failed: https://www.radioking.com/play/radio-qualita: Server returned 404 Not Found",
-    "observed_failures": 1,
+    "result": "ok",
+    "observed_failures": 0,
     "url": "https://www.radioking.com/play/radio-qualita",
     "uncertain": false,
     "disposition": "active",
-    "attempts": [],
-    "last_failed_day": "2026-12-16",
-    "last_counted_day": "2026-12-16"
+    "attempts": []
   },
   "radio-b5b9d7ed-2c9f-4f8a-98ac-440631f2b100": {
     "failures": 0,
@@ -1652,12 +1666,13 @@
     "failures": 0,
     "last_success": "2026-12-16",
     "last_check": "2026-12-16",
-    "result": "ok",
-    "observed_failures": 0,
+    "result": "HTTP timeout",
+    "observed_failures": 1,
     "url": "https://online.star33radio.com:1115/stream",
-    "uncertain": false,
+    "uncertain": true,
     "disposition": "active",
-    "attempts": []
+    "attempts": [],
+    "last_failed_day": "2026-12-16"
   },
   "radio-bbb4b5d5-257d-446d-887b-0f09551cc962": {
     "failures": 0,

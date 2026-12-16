@@ -1,8 +1,8 @@
 # IPTV report — 2026-12-16
 Total: 145
-Working TV: 27
-Working radio: 103
-Failed: 15
+Working TV: 25
+Working radio: 99
+Failed: 21
 Replacements: 0
 Mass failure freeze: False
 Unavailable entries: 1 (proposed only during freeze)
@@ -14,13 +14,17 @@ Unavailable entries: 1 (proposed only during freeze)
 
 ## Initial failures by host
 - stream.mcquack.net: 11
+- jointil.com: 3
 - kanlivep2event-i.akamaihd.net: 2
+- janya-digimix.akamaized.net: 1
+- edge3.uk.kab.tv: 1
 - 176.9.7.145: 1
-- www.radioking.com: 1
+- radioangelika.com: 1
+- online.star33radio.com: 1
 
 | Channel | Result | Last success | Observed failed days | Counted failed days | Disposition |
 |---|---|---|---|---|---|
-| Angel TV Hebrew (720p) | ok | 2026-12-16 | 0 | 0 | active |
+| Angel TV Hebrew (720p) | media probe timeout | 2026-12-16 | 1 | 0 | active / uncertain |
 | Arutz HaYeladim (720p) | ok | 2026-12-16 | 0 | 0 | active |
 | Channel 9 (Israel) (1080p) | ok | 2026-12-16 | 0 | 0 | active |
 | Channel 13 (Israel) | ok | 2026-12-16 | 0 | 0 | active |
@@ -39,7 +43,7 @@ Unavailable entries: 1 (proposed only during freeze)
 | i24NEWS French (1080p) | ok | 2026-12-16 | 0 | 0 | active |
 | i24NEWS Hebrew (1080p) | ok | 2026-12-16 | 0 | 0 | active |
 | Junior (720p) | ok | 2026-12-16 | 0 | 0 | active |
-| Kabbalah for the People Israel (504p) [Not 24/7] | ok | 2026-12-16 | 0 | 0 | active |
+| Kabbalah for the People Israel (504p) [Not 24/7] | media probe timeout | 2026-12-16 | 1 | 0 | active / uncertain |
 | Kan 11 (1080p) | ok | 2026-12-16 | 0 | 0 | active |
 | Kan Educational (720p) | HTTP 403 | never | 1 | 0 | active / uncertain |
 | Knesset Channel (576p) | ok | 2026-12-16 | 0 | 0 | active |
@@ -84,8 +88,8 @@ Unavailable entries: 1 (proposed only during freeze)
 | Radio A-Shams 98.1FM | ok | 2026-12-16 | 0 | 0 | active |
 | Radio Nas 103.3FM | ok | 2026-12-16 | 0 | 0 | active |
 | Radios Nostalgia 96.3FM | ok | 2026-12-16 | 0 | 0 | active |
-| #joint radio Beat Trance | ok | 2026-12-16 | 0 | 0 | active |
-| #Joint Radio Reggae | ok | 2026-12-16 | 0 | 0 | active |
+| #joint radio Beat Trance | HTML instead of media | 2026-12-16 | 1 | 1 | active |
+| #Joint Radio Reggae | HTML instead of media | 2026-12-16 | 1 | 1 | active |
 | AVIVmedia | HTTP timeout | 2026-12-09 | 1 | 0 | active / uncertain |
 | DizGraf Radio | ok | 2026-12-16 | 0 | 0 | active |
 | Eli Nisman Radio | ok | 2026-12-16 | 0 | 0 | active |
@@ -99,7 +103,7 @@ Unavailable entries: 1 (proposed only during freeze)
 | Kol Chai Music | ok | 2026-12-16 | 0 | 0 | active |
 | Kol Play | ok | 2026-12-16 | 0 | 0 | active |
 | Noshmim Mizrahit | ok | 2026-12-16 | 0 | 0 | active |
-| Radio Angelika | ok | 2026-12-16 | 0 | 0 | active |
+| Radio Angelika | HTTP timeout | 2026-12-16 | 1 | 0 | active / uncertain |
 | Radio Love Soft Romantic | ok | 2026-12-16 | 0 | 0 | active |
 | Radio Plus | ok | 2026-12-16 | 0 | 0 | active |
 | Radios 100FM - 100% 80s | ok | 2026-12-16 | 0 | 0 | active |
@@ -155,20 +159,23 @@ Unavailable entries: 1 (proposed only during freeze)
 | إذاعة الصلاة / Prayer Radio | ok | 2026-12-16 | 0 | 0 | active |
 | KHZ - רדיו קול הצפון | ok | 2026-12-16 | 0 | 0 | active |
 | Radio Nahariya | ok | 2026-12-16 | 0 | 0 | active |
-| Radio Qualita | media probe failed: https://www.radioking.com/play/radio-qualita: Server returned 404 Not Found | 2026-12-14 | 1 | 1 | active |
+| Radio Qualita | ok | 2026-12-16 | 0 | 0 | active |
 | Radio Sahar | ok | 2026-12-16 | 0 | 0 | active |
 | RADIO TIKVA | ok | 2026-12-16 | 0 | 0 | active |
 | Radios 100FM - 100% Stand-Up | ok | 2026-12-16 | 0 | 0 | active |
 | Reichmann AudioVersity | ok | 2026-12-16 | 0 | 0 | active |
-| Star 33 Radiostation | ok | 2026-12-16 | 0 | 0 | active |
+| Star 33 Radiostation | HTTP timeout | 2026-12-16 | 1 | 0 | active / uncertain |
 | Душа Кавказа | ok | 2026-12-16 | 0 | 0 | active |
-| #joint radio Blues Rock | ok | 2026-12-16 | 0 | 0 | active |
+| #joint radio Blues Rock | HTML instead of media | 2026-12-16 | 1 | 1 | active |
 | Eco 99FM | ok | 2026-12-16 | 0 | 0 | active |
 | Keshet 12 (1080p) | HTTP 403 | never | 1 | 1 | unavailable |
 
 ## Replacements
 
 ## Repair attempts
+### Angel TV Hebrew (720p) — media probe timeout
+Candidates discovered: 0
+- No distinct eligible candidate found, or mass-failure freeze is active.
 ### Channel 24 (Israel) (1080p) — HTTP 403
 Candidates discovered: 3
 Official viewing/reference page: https://www.mako.co.il/24tv
@@ -185,6 +192,9 @@ Candidates discovered: 0
 Candidates discovered: 0
 - No distinct eligible candidate found, or mass-failure freeze is active.
 ### HOT Zone (1080p) — HTTP 403
+Candidates discovered: 0
+- No distinct eligible candidate found, or mass-failure freeze is active.
+### Kabbalah for the People Israel (504p) [Not 24/7] — media probe timeout
 Candidates discovered: 0
 - No distinct eligible candidate found, or mass-failure freeze is active.
 ### Kan Educational (720p) — HTTP 403
@@ -213,11 +223,23 @@ Candidates discovered: 2
 Official viewing/reference page: https://www.makan.org.il/live/radio.aspx?stationid=24
 - configured broadcaster candidate: https://makanradio.media.kan.org.il/hls/live/2024818/2024818/playlist.m3u8 — connection/DNS error: HTTPSConnectionPool(host='makanradio.media.kan.org.il', port=443): Max retries exceeded with url: /hls/live/2024818/2024
 - configured broadcaster candidate: http://kanlive.akamaized.net/makan/smil:makan_mp4.smil/playlist.m3u8 — connection/DNS error: HTTPConnectionPool(host='kanlive.akamaized.net', port=80): Max retries exceeded with url: /makan/smil:makan_mp4.smil/pla
+### #joint radio Beat Trance — HTML instead of media
+Candidates discovered: 0
+- No distinct eligible candidate found, or mass-failure freeze is active.
+### #Joint Radio Reggae — HTML instead of media
+Candidates discovered: 0
+- No distinct eligible candidate found, or mass-failure freeze is active.
 ### AVIVmedia — HTTP timeout
 Candidates discovered: 2
 - Radio Browser UUID: http://148.251.43.214/[path withheld] — source authorization needs review
 - Radio Browser UUID: https://equinox.shoutca.st/[path withheld] — source authorization needs review
-### Radio Qualita — media probe failed: https://www.radioking.com/play/radio-qualita: Server returned 404 Not Found
+### Radio Angelika — HTTP timeout
+Candidates discovered: 1
+- Radio Browser UUID: https://radioangelika.com/[path withheld] — source authorization needs review
+### Star 33 Radiostation — HTTP timeout
+Candidates discovered: 0
+- No distinct eligible candidate found, or mass-failure freeze is active.
+### #joint radio Blues Rock — HTML instead of media
 Candidates discovered: 0
 - No distinct eligible candidate found, or mass-failure freeze is active.
 ### Keshet 12 (1080p) — HTTP 403
