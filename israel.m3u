@@ -292,3 +292,5 @@ https://www.kavkazportal.com/live
 https://jointil.com/stream-blues
 #EXTINF:-1 radio="true" group-title="Israel Radio | Main" tvg-id="radio-5357dc24-46cc-4671-9b55-26b811820c6c" tvg-logo="https://www.radio.net/images/broadcasts/39/23/20612/1/c300.png",Eco 99FM
 https://eco-live.mediacast.co.il/99fm_aac
+#EXTINF:-1 radio="true" group-title="Israel Radio | Religious" tvg-id="radio-17b1a2ed-edad-42cf-b956-c6548e4026d3" tvg-logo="https://radio.sandrokob.online/icon-512.png",إذاعة الصلاة | Prayer Radio
+https://radio.sandrokob.online/stream
